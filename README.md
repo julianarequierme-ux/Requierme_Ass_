@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Dynamic Projects
+
+- The dynamic route accepts `params` as a Promise in Next.js 16. The project page awaits `params` before reading the `slug`.
+- `loading.tsx` is displayed while the page is loading. The project page includes a 2-second delay, and `error.tsx` is shown when `/projects/broken` is visited.
+- `error.tsx` must start with `"use client"` because it uses the `reset` callback and interactive retry button from the client boundary.

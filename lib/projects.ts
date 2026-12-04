@@ -9,7 +9,7 @@ export const projects: Project[] = [
     slug: "tripease",
     name: "TripEase",
     description:
-      "A travel management website that helps users organize trips, itineraries, and travel details.",
+      "A travel management website that helps users ofganize trips, itineraries, and travel details.",
   },
   {
     slug: "senior-citizen-management-system",

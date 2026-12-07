@@ -40,3 +40,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - The dynamic route accepts `params` as a Promise in Next.js 16. The project page awaits `params` before reading the `slug`.
 - `loading.tsx` is displayed while the page is loading. The project page includes a 2-second delay, and `error.tsx` is shown when `/projects/broken` is visited.
 - `error.tsx` must start with `"use client"` because it uses the `reset` callback and interactive retry button from the client boundary.
+

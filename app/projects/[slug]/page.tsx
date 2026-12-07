@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects } from "@/lib/projects";
+import FavoriteButton from "./favorite-button";
 
 export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
@@ -29,9 +30,12 @@ export default async function ProjectPage({
     <article className="project-detail">
       <h1>{project.name}</h1>
       <p>{project.description}</p>
-      <Link href="/projects" className="back-link">
-        Back to Projects
-      </Link>
+      <div className="project-actions">
+        <FavoriteButton />
+        <Link href="/projects" className="button button-secondary back-link">
+          Back to Projects
+        </Link>
+      </div>
     </article>
   );
 }

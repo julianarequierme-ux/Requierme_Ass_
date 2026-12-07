@@ -124,6 +124,12 @@ body {
   color: var(--foreground);
 }
 
+.favorite-button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
 .content-card {
   max-width: 760px;
   border: 1px solid #e2e5ee;
@@ -198,10 +204,15 @@ body {
   line-height: 1.75;
 }
 
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 .back-link {
   display: inline-block;
-  margin-top: 24px;
-  color: var(--accent);
   font-weight: 800;
   text-decoration: none;
 }

@@ -181,6 +181,39 @@ body {
   text-decoration: none;
 }
 
+.project-search {
+  display: grid;
+  gap: 8px;
+  max-width: 520px;
+  margin-bottom: 24px;
+  color: var(--foreground);
+  font-weight: 700;
+}
+
+.project-search input {
+  width: 100%;
+  border: 1px solid #d9ddea;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 12px 14px;
+  color: var(--foreground);
+  font: inherit;
+}
+
+.project-search input:focus-visible {
+  outline: 3px solid rgba(79, 70, 229, 0.3);
+  outline-offset: 2px;
+}
+
+.project-results {
+  display: grid;
+  gap: 24px;
+}
+
+.project-empty {
+  color: #596278;
+}
+
 .project-detail,
 .project-state {
   max-width: 760px;

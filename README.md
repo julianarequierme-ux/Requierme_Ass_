@@ -41,3 +41,9 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 - `loading.tsx` is displayed while the page is loading. The project page includes a 2-second delay, and `error.tsx` is shown when `/projects/broken` is visited.
 - `error.tsx` must start with `"use client"` because it uses the `reset` callback and interactive retry button from the client boundary.
 
+## Searchable Projects Lab
+
+1. `app/projects/projects-search.tsx`, `app/projects/[slug]/favorite-button.tsx`, `app/projects/[slug]/error.tsx`, and `app/projects/components-demo/like-button.tsx` are Client Components. They use state or event handlers for searching, favoriting, retrying after an error, and changing the Like count.
+2. The `/projects` page stays a Server Component because it can read the project data and render the page without browser state; only the search interaction needs client-side JavaScript.
+3. The server page imports the project list and passes it to `ProjectsSearch` through its `projects` prop. React serializes that data across the Server/Client boundary, where the search component filters it.
+
